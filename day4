@@ -1,0 +1,43 @@
+# Day 4 – DDL and DML Commands in SQL Server
+
+## Introduction
+On the fourth day of my internship, I learned about DDL (Data Definition Language) and DML (Data Manipulation Language) commands in SQL Server. I also practiced these commands using SQL queries.
+
+## Topics Covered
+
+### DDL – Data Definition Language
+- CREATE – Creating database tables.
+- ALTER – Modifying existing tables.
+- DROP – Removing database objects.
+- TRUNCATE – Removing all records from a table.
+
+### DML – Data Manipulation Language
+- INSERT – Adding records.
+- UPDATE – Modifying existing records.
+- DELETE – Removing records.
+
+## Practical Learning
+
+```sql
+CREATE TABLE Emp_tbl (
+    EmpName VARCHAR(30),
+    Age INT
+);
+
+ALTER TABLE Emp_tbl
+ADD Gender VARCHAR(10);
+
+INSERT INTO Emp_tbl
+VALUES ('Arun', 22, 'Male');
+
+UPDATE Emp_tbl
+SET Age = 23
+WHERE EmpName = 'Arun';
+
+SELECT * FROM Emp_tbl;
+```
+
+## Learning Outcome
+Understood the difference between DDL and DML commands and gained practical experience in creating, modifying, and managing database tables and records.
+
+**Day 4 Completed! 🚀**
