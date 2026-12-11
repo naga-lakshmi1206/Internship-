@@ -1,0 +1,27 @@
+# Day 1 – Docker Installation 🐳
+
+## Introduction
+On the first day of my internship, I learned about Docker and its importance in modern software development. I explored the basic concepts of Docker and completed the installation process.
+
+## Topics Covered
+- Introduction to Docker.
+- What is Docker?
+- Why Docker is used.
+- Understanding Docker Containers.
+- Introduction to Docker Desktop.
+- Docker Desktop installation on Windows.
+- Verifying Docker installation.
+
+## Commands Practiced
+
+```bash
+docker --version
+docker version
+docker info
+docker run hello-world
+```
+
+## Learning Outcome
+Gained basic knowledge of Docker, understood containerization concepts, and learned how to install and verify Docker Desktop.
+
+**Day 1 Completed! 🚀**
