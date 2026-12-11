@@ -1,0 +1,33 @@
+# Day 3 – Data Types in SQL Server
+
+## Introduction
+On the third day of my internship, I learned about different data types in Microsoft SQL Server and understood how data types are used to define table columns.
+
+## Topics Covered
+- Introduction to SQL Server Data Types.
+- Integer Data Types.
+- Character and String Data Types.
+- Decimal and Numeric Data Types.
+- Date and Time Data Types.
+- Boolean Data Type (BIT).
+- VARCHAR and NVARCHAR.
+- INT, FLOAT, DATE, and other data types.
+
+## Practical Learning
+
+Practiced creating tables using different data types.
+
+```sql
+CREATE TABLE Employee (
+    EmpID INT,
+    EmpName VARCHAR(30),
+    Age INT,
+    Salary DECIMAL(10,2),
+    JoinDate DATE
+);
+```
+
+## Learning Outcome
+Understood different SQL Server data types and learned how to select suitable data types while creating database tables.
+
+**Day 3 Completed! 🚀**
