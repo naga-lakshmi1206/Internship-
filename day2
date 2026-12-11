@@ -1,0 +1,24 @@
+# Day 2 – DBeaver Installation and Database Connection
+
+## Introduction
+On the second day of my internship, I learned about DBeaver, a database management tool, and practiced connecting it with Microsoft SQL Server.
+
+## Topics Covered
+- Introduction to DBeaver.
+- DBeaver installation.
+- Database connection configuration.
+- Connecting DBeaver with Microsoft SQL Server.
+- Understanding Host and Port.
+- SQL Server Authentication.
+- Username and Password configuration.
+- Creating and executing SQL scripts.
+
+## Practical Learning
+- Configured a SQL Server connection.
+- Practiced database connectivity.
+- Executed SQL queries using DBeaver.
+
+## Learning Outcome
+Learned how to install and configure DBeaver and gained practical experience in connecting to Microsoft SQL Server.
+
+**Day 2 Completed! 🚀**
