@@ -1,0 +1,44 @@
+## Environment Setup
+
+Completed the initial environment setup for Full Stack Development using React and .NET.
+
+### Tools and Technologies Installed
+
+- **.NET SDK:** 10.0.405
+- **Node.js:** v24.13.0
+- **npm:** 11.6.2
+- **Docker:** 29.10.1
+- **Visual Studio Code:** 1.150.0
+- **PostgreSQL:** 18.7
+- **Git:** 2.56.1
+- **pgAdmin 4:** Installation status to be verified
+
+### Setup Activities
+
+- Installed the .NET 10 SDK.
+- Installed Node.js and npm.
+- Installed Docker Desktop.
+- Installed Visual Studio Code.
+- Installed PostgreSQL 18.
+- Configured PostgreSQL password authentication.
+- Installed Git for version control.
+
+### Verification
+
+Verified the installed tool versions using terminal commands.
+
+```bash
+dotnet --version
+node -v
+npm -v
+docker --version
+code --version
+psql --version
+git --version
+```
+
+### Learning Progress
+
+Completed the initial development environment setup. Ready to proceed with React, TypeScript, C#, .NET Web API, PostgreSQL, and Docker.
+
+**Status:** Environment Setup Completed
